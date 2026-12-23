@@ -1,6 +1,6 @@
 # Movie Recommendation System
 
-This project is a Jupyter notebook for trying a few movie recommendation methods with the MovieLens data from the IBM Machine Learning with Python course.
+This project is a Jupyter notebook for trying a few movie recommendation methods with the MovieLens data.
 
 The notebook includes:
 - Content-Based Filtering
